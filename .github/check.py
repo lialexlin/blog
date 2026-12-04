@@ -2,6 +2,7 @@
 import re
 import sys
 from pathlib import Path
+from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "_site"
@@ -14,6 +15,7 @@ KEYS = {
     "hide_date",  # no date above the title
 }
 errors = []
+sys.stdout.reconfigure(encoding="utf-8")  # Windows pipes default to cp1252
 
 
 def frontmatter(text):
@@ -37,26 +39,34 @@ for path in [*ROOT.glob("*.md"), *ROOT.glob("zh/*.md")]:
         errors.append(f"{name}: unknown frontmatter {sorted(set(meta) - KEYS)}")
     prose = re.sub(r"^```(?!dataview).*?^```|`[^`\n]+`", "", body, flags=re.S | re.M)
     if "[[" in prose:
-        errors.append(f"{name}: wiki link; write [text]({{{{ 'slug' | relative_url }}}})")
+        errors.append(f"{name}: wiki syntax; write [text]({{{{ 'slug' | relative_url }}}}) or ![alt](image/file.png)")
     if "```dataview" in prose:
         errors.append(f"{name}: dataview block does not render here")
     # After a list or quote, kramdown nests such a heading inside it.
-    for heading in re.findall(r"[^\n]\n(#{1,6} .*)", prose):
+    for heading in re.findall(r"^(?:[ \t]*(?:>|[-*+] |\d+\. )|[ \t]+(?=\S)).*\n(#{1,6} .*)", prose, re.M):
         errors.append(f"{name}: needs a blank line before '{heading.strip()}'")
 
 for name, meta in posts.items():
     if not name.startswith("zh/"):
         continue
-    # Without its own permalink a zh page takes /<filename> and collides with the English one.
+    # Published Chinese URLs are /zh/<filename>, extensionless; breaking that breaks inbound links.
     if meta.get("lang") != "zh" or meta.get("permalink") != "/" + name[:-3]:
         errors.append(f"{name}: needs lang: zh and permalink: /{name[:-3]}")
     english = posts.get(name[3:])
     if english and english.get("date") != meta.get("date"):
         errors.append(f"{name}: date differs from {name[3:]}")
 
-for private in ("CLAUDE.md", "AGENTS.md", "Gemfile", "Gemfile.lock"):
-    if (SITE / private).exists():
-        errors.append(f"_site/{private} is published")
+# By stem: Pages renders a Markdown file without frontmatter to .html.
+for stem in ("CLAUDE", "AGENTS", "README", "Gemfile"):
+    for found in SITE.glob(f"{stem}*"):
+        errors.append(f"_site/{found.name} is published")
+
+for page in SITE.rglob("*.html"):
+    for src in re.findall(r'<img[^>]*\ssrc="(?!https?:|data:|//)([^"]+)"', page.read_text(encoding="utf-8")):
+        path = unquote(src.split("?")[0])
+        target = SITE / path.removeprefix("/blog/") if path.startswith("/") else page.parent / path
+        if not target.is_file():
+            errors.append(f"_site/{page.relative_to(SITE).as_posix()}: missing image {path}")
 
 
 def listing(page, zh, wip):
