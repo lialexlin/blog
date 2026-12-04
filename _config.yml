@@ -2,6 +2,7 @@ title: Writings
 baseurl: /blog
 permalink: /:slug
 liquid:
+  # A filter Pages' Jekyll 3 lacks fails the build instead of rendering blank.
   strict_filters: true
 
 exclude:

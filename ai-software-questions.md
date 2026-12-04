@@ -243,6 +243,7 @@ A working list of questions I'm asking myself to develop a clearer view on AI in
 ### What's the exit strategy for AI startups? Any examples of M&A or secondary transactions?
 
 >- 
+
 ## Personal AI stack 
 
 ### What models, tools, or agents do I use day-to-day, and what recent experiment has materially changed how I work?

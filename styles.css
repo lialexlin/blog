@@ -1,7 +1,9 @@
 /* lialexlin design system — blog stylesheet.
    Tokens + prose pulled from Alex's claude.ai/design project
    (019dd1ca-a689-7f36-a153-a15ba8d705f5), layout adapted from
-   templates/portfolio/Portfolio.dc.html. */
+   templates/portfolio/Portfolio.dc.html.
+   That project is the source of truth: re-sync from it, never fork token
+   values here. */
 
 *,
 *::before,
