@@ -12,10 +12,4 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - uses: actions/jekyll-build-pages@v1
-      - name: Check output
-        run: |
-          test -f _site/index.html
-          test -f _site/zh/index.html
-          for f in Gemfile Gemfile.lock CLAUDE.md AGENTS.md; do
-            if [ -e "_site/$f" ]; then echo "[ERROR] $f is published"; exit 1; fi
-          done
+      - run: python3 .github/check.py
