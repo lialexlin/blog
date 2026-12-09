@@ -58,7 +58,8 @@ for name, meta in posts.items():
 
 # By stem: Pages renders a Markdown file without frontmatter to .html.
 for stem in ("CLAUDE", "AGENTS", "README", "Gemfile"):
-    for found in SITE.glob(f"{stem}*"):
+    # startswith, not glob: Windows globs ignore case and would catch claude-code-*.
+    for found in (p for p in SITE.iterdir() if p.name.startswith(stem)):
         errors.append(f"_site/{found.name} is published")
 
 for page in SITE.rglob("*.html"):
