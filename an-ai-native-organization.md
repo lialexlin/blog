@@ -2,6 +2,7 @@
 layout: post
 title: An AI-Native Organization
 date: 2026-12-09
+source: An AI native organization 2026-12-09
 ---
 An AI-native organization doesn't simply mean "every person adopts Claude Code / Codex". AI makes producing work almost free. What stays expensive is trusting it: no one questions whether an Excel model is right, but everyone questions how good an AI output is. The bottleneck moves from making work to trusting it, so an AI-native organization is one that has learned to trust AI output cheaply.
 

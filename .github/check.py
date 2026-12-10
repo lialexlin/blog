@@ -13,6 +13,7 @@ KEYS = {
     "index",      # false: on no listing
     "hide_toc",   # no table of contents
     "hide_date",  # no date above the title
+    "source",     # the vault note the post is generated from (the blog-post skill's publish.py)
 }
 errors = []
 sys.stdout.reconfigure(encoding="utf-8")  # Windows pipes default to cp1252
