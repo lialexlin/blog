@@ -23,10 +23,8 @@ vendor/
 # Local env
 .env
 
-# Claude Code: local-only, except committed skills
-.claude/*
-!.claude/skills/
-!.claude/skills/**
+# Claude Code: local-only (the blog-post skill lives in the vault, Exponential-Growth/.claude/skills)
+.claude/
 
 # Local preview scripts (platform-specific)
 serve.command
