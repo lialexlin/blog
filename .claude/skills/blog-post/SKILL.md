@@ -19,10 +19,6 @@ date: YYYY-MM-DD
 
 The Chinese version goes under the same filename in `zh/`. It is a rewrite for a Taiwanese reader, not a translation: native Taiwanese register, never Simplified characters, translated calques or Mainland corporate jargon, because Alex hears translationese at once and it reads as AI. Full-width punctuation, with half-width kept for clock times, code, inline English and YAML; —— rarely, since a peppered draft reads as AI-written. AI terms of art stay in plain English inside the Chinese; Alex's own coined series terms get one bilingual first mention, as in 人設工程（identity engineering）.
 
-## Publishing from the Obsidian vault
-
-Convert vault syntax, strip vault-only frontmatter, copy the images into `image/`, then check the result renders.
-
 ## Markdown quirk
 
 A blockquote between list items restarts the numbering: escape the numbers after it as `N\.`.
