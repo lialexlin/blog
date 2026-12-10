@@ -7,8 +7,8 @@ An AI-native organization doesn't simply mean "every person adopts Claude Code /
 
 Related: [The AI-Native Way to Run a Traditional Business]({{ 'the-ai-native-way-to-run-a-traditional-business' | relative_url }}), [The AI-Native Playbook]({{ 'the-ai-native-playbook' | relative_url }}).
 
-<figure style="margin:2rem 0;overflow-x:auto">
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" style="height:auto;display:block;min-width:600px" viewBox="0 0 760 352" font-family="'DM Sans', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img">
+<figure>
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" style="height:auto;display:block" viewBox="0 0 760 352" font-family="'DM Sans', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img">
 <title>Cost of making and trusting, before AI and with AI</title>
 <rect x="0.5" y="0.5" width="759" height="305" rx="4" fill="#f7f8fa" stroke="#e3e7ee" stroke-width="1"/>
 <rect x="30" y="30" width="340" height="246" rx="6" fill="none" stroke="#a6afc0" stroke-width="1" stroke-dasharray="4 3"/><text x="46" y="54" font-size="11" fill="#5a6478">Before AI</text><line x1="70" y1="78" x2="70" y2="236" stroke="#a6afc0" stroke-width="1"/><line x1="70" y1="236" x2="340" y2="236" stroke="#a6afc0" stroke-width="1"/><text x="64" y="74" font-size="10.5" fill="#5a6478">Cost</text><rect x="120" y="106" width="64" height="130" fill="#b3c0d8" stroke="none"/><text x="152" y="98" font-size="12" font-weight="600" fill="#0f1729" text-anchor="middle">high</text><text x="152" y="256" font-size="13" fill="#0f1729" text-anchor="middle" >Making</text><rect x="230" y="164" width="64" height="72" fill="#b3c0d8" stroke="none"/><text x="262" y="156" font-size="12" font-weight="600" fill="#0f1729" text-anchor="middle">medium</text><text x="262" y="256" font-size="13" fill="#0f1729" text-anchor="middle" >Trusting</text><rect x="390" y="30" width="340" height="246" rx="6" fill="none" stroke="#a6afc0" stroke-width="1" stroke-dasharray="4 3"/><text x="406" y="54" font-size="11" fill="#5a6478">With AI</text><line x1="430" y1="78" x2="430" y2="236" stroke="#a6afc0" stroke-width="1"/><line x1="430" y1="236" x2="700" y2="236" stroke="#a6afc0" stroke-width="1"/><text x="424" y="74" font-size="10.5" fill="#5a6478">Cost</text><rect x="480" y="230" width="64" height="6" fill="#b3c0d8" stroke="none"/><text x="512" y="222" font-size="12" font-weight="600" fill="#0f1729" text-anchor="middle">~0</text><text x="512" y="256" font-size="13" fill="#0f1729" text-anchor="middle" >Making</text><rect x="590" y="164" width="64" height="72" fill="#eef1f7" stroke="#1c2b4a" stroke-width="1.25"/><text x="622" y="156" font-size="12" font-weight="600" fill="#1c2b4a" text-anchor="middle">medium</text><text x="622" y="256" font-size="13" fill="#1c2b4a" text-anchor="middle" font-weight='600'>Trusting</text><line x1="294" y1="164" x2="590" y2="164" stroke="#a6afc0" stroke-width="1" stroke-dasharray="3 3"/>
@@ -45,8 +45,8 @@ When output was limited by human bandwidth, the reviewer was almost never the bo
 - **Verification scales with AI:** does the number tie to the source, was the template followed, what changed since the last version.
 - **Judgment does not:** is this the right call. The way to scale judgment is to shrink how much of it each piece of work needs.
 
-<figure style="margin:2rem 0;overflow-x:auto">
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" style="height:auto;display:block;min-width:600px" viewBox="0 0 760 337" font-family="'DM Sans', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img">
+<figure>
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" style="height:auto;display:block" viewBox="0 0 760 337" font-family="'DM Sans', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img">
 <title>Reviewer effort against output volume: verification by hand rises steeply, verification with AI stays flat, judgment rises steadily</title>
 <rect x="0.5" y="0.5" width="759" height="290" rx="4" fill="#f7f8fa" stroke="#e3e7ee" stroke-width="1"/>
 <line x1="80" y1="50" x2="80" y2="250" stroke="#a6afc0" stroke-width="1"/><line x1="80" y1="250" x2="560" y2="250" stroke="#a6afc0" stroke-width="1"/><text x="80" y="38" font-size="10.5" fill="#5a6478">Reviewer effort</text><text x="560" y="270" font-size="10.5" fill="#5a6478" text-anchor="end">Output volume</text>
@@ -107,8 +107,8 @@ Every role has a part in building trust. Roles have two independent axes: the **
 
 Infra builders are usually the binding constraint. A guru can show what's possible, but only infra makes it trustworthy at scale.
 
-<figure style="margin:2rem 0;overflow-x:auto">
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" style="height:auto;display:block;min-width:600px" viewBox="0 0 760 359" font-family="'DM Sans', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img">
+<figure>
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" style="height:auto;display:block" viewBox="0 0 760 359" font-family="'DM Sans', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img">
 <title>How the functions interact: every scalable path from idea to adoption runs through infra builders</title>
 <rect x="0.5" y="0.5" width="759" height="312" rx="4" fill="#f7f8fa" stroke="#e3e7ee" stroke-width="1"/>
 <rect x="30" y="30" width="700" height="266" rx="6" fill="none" stroke="#a6afc0" stroke-width="1" stroke-dasharray="4 3"/><text x="46" y="54" font-size="11" fill="#5a6478">Key decision makers: set direction, thresholds and rewards</text>
@@ -166,8 +166,8 @@ Things change at different speeds, so each layer gets its own pace:
 - **Workflows change on a fixed rhythm**, e.g. once a quarter, decided by the key decision makers. Project owners pilot a change first, and followers move only after the pilot proves it.
 - **Principles, and where the record lives, change rarely**, e.g. once a year.
 
-<figure style="margin:2rem 0;overflow-x:auto">
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" style="height:auto;display:block;min-width:600px" viewBox="0 0 760 322" font-family="'DM Sans', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img">
+<figure>
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" style="height:auto;display:block" viewBox="0 0 760 322" font-family="'DM Sans', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img">
 <title>Tools change constantly, workflows quarterly, principles about yearly</title>
 <rect x="0.5" y="0.5" width="759" height="275" rx="4" fill="#f7f8fa" stroke="#e3e7ee" stroke-width="1"/>
 <text x="30" y="60" font-size="13.5" font-weight="600" fill="#0f1729">Tools</text><text x="30" y="76" font-size="10.5" fill="#5a6478">change constantly</text><line x1="260" y1="66" x2="730" y2="66" stroke="#a6afc0" stroke-width="1"/><text x="30" y="130" font-size="13.5" font-weight="600" fill="#0f1729">Workflows</text><text x="30" y="146" font-size="10.5" fill="#5a6478">change quarterly</text><line x1="260" y1="136" x2="730" y2="136" stroke="#a6afc0" stroke-width="1"/><text x="30" y="200" font-size="13.5" font-weight="600" fill="#1c2b4a">Principles</text><text x="30" y="216" font-size="10.5" fill="#5a6478">change rarely</text><line x1="260" y1="206" x2="730" y2="206" stroke="#a6afc0" stroke-width="1"/>

@@ -21,7 +21,7 @@ The Chinese version goes under the same filename in `zh/`. It is a rewrite for a
 
 ## Publishing from the Obsidian vault
 
-Convert vault syntax, strip vault-only frontmatter, copy the images into `image/`, then check the result renders.
+Convert vault syntax, strip vault-only frontmatter, copy the images into `image/`, then check the result renders. A drawn figure stays the vault's inline `<figure><svg>` block as it is, with no sizing styles added: the layout fits it to the column and opens it full-screen on a tap, so check it on a phone-width screen too.
 
 ## Markdown quirk
 
