@@ -576,6 +576,66 @@ article > h1 {
   border-radius: var(--radius-md);
 }
 
+/* ============ FIGURES ============ */
+/* Inline <figure><svg> blocks fit the column; a tap opens them full-screen (post.html). */
+.article-content figure {
+  margin: 32px 0;
+  cursor: zoom-in;
+}
+
+.article-content figure svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+@media (max-width: 640px) {
+  .article-content figure::after {
+    content: 'Tap to enlarge';
+    display: block;
+    margin-top: 6px;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: var(--ls-wide);
+    color: var(--text-muted);
+  }
+}
+
+.figure-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: flex;
+  overflow: auto;
+  background: var(--white);
+  -webkit-overflow-scrolling: touch;
+}
+
+.figure-lightbox__inner {
+  margin: auto;
+  padding: 64px 20px 32px;
+  /* Wider than a phone, so labels stay readable; the overlay scrolls to pan. */
+  width: max(900px, min(1200px, 92vw));
+  flex: 0 0 auto;
+  box-sizing: border-box;
+}
+
+.figure-lightbox__close {
+  position: fixed;
+  top: 12px;
+  right: 12px;
+  z-index: 2001;
+  padding: 8px 14px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: var(--ls-wide);
+  color: var(--text-primary);
+  background: var(--white);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
 /* ============ READING PROGRESS ============ */
 .reading-progress {
   position: fixed;

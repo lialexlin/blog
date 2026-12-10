@@ -164,3 +164,47 @@ layout: default
     });
   });
 </script>
+
+<script>
+  // Figures: a tap or Enter opens an inline-SVG figure full-screen, where it can be panned and pinch-zoomed.
+  document.addEventListener('DOMContentLoaded', function() {
+    function close(overlay) {
+      overlay.remove();
+      document.body.style.overflow = '';
+    }
+
+    function open(figure) {
+      const overlay = document.createElement('div');
+      overlay.className = 'figure-lightbox';
+      overlay.setAttribute('role', 'dialog');
+      overlay.setAttribute('aria-modal', 'true');
+
+      const inner = document.createElement('div');
+      inner.className = 'figure-lightbox__inner';
+      inner.appendChild(figure.querySelector('svg').cloneNode(true));
+      overlay.appendChild(inner);
+
+      const button = document.createElement('button');
+      button.className = 'figure-lightbox__close';
+      button.textContent = 'Close';
+      button.addEventListener('click', () => close(overlay));
+      overlay.appendChild(button);
+
+      overlay.addEventListener('click', e => { if (e.target === overlay) close(overlay); });
+      overlay.addEventListener('keydown', e => { if (e.key === 'Escape') close(overlay); });
+
+      document.body.appendChild(overlay);
+      document.body.style.overflow = 'hidden';
+      button.focus();
+    }
+
+    document.querySelectorAll('.article-content figure').forEach(figure => {
+      if (!figure.querySelector('svg')) return;
+      figure.tabIndex = 0;
+      figure.setAttribute('role', 'button');
+      figure.setAttribute('aria-label', 'Enlarge figure');
+      figure.addEventListener('click', () => open(figure));
+      figure.addEventListener('keydown', e => { if (e.key === 'Enter') open(figure); });
+    });
+  });
+</script>
