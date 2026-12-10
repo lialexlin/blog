@@ -7,6 +7,17 @@ An AI-native organization doesn't simply mean "every person adopts Claude Code /
 
 Related: [The AI-Native Way to Run a Traditional Business]({{ 'the-ai-native-way-to-run-a-traditional-business' | relative_url }}), [The AI-Native Playbook]({{ 'the-ai-native-playbook' | relative_url }}).
 
+<figure style="margin:2rem 0;overflow-x:auto">
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" style="height:auto;display:block;min-width:600px" viewBox="0 0 760 352" font-family="'DM Sans', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img">
+<title>Cost of making and trusting, before AI and with AI</title>
+<rect x="0.5" y="0.5" width="759" height="305" rx="4" fill="#f7f8fa" stroke="#e3e7ee" stroke-width="1"/>
+<rect x="30" y="30" width="340" height="246" rx="6" fill="none" stroke="#a6afc0" stroke-width="1" stroke-dasharray="4 3"/><text x="46" y="54" font-size="11" fill="#5a6478">Before AI</text><line x1="70" y1="78" x2="70" y2="236" stroke="#a6afc0" stroke-width="1"/><line x1="70" y1="236" x2="340" y2="236" stroke="#a6afc0" stroke-width="1"/><text x="64" y="74" font-size="10.5" fill="#5a6478">Cost</text><rect x="120" y="106" width="64" height="130" fill="#b3c0d8" stroke="none"/><text x="152" y="98" font-size="12" font-weight="600" fill="#0f1729" text-anchor="middle">high</text><text x="152" y="256" font-size="13" fill="#0f1729" text-anchor="middle" >Making</text><rect x="230" y="164" width="64" height="72" fill="#b3c0d8" stroke="none"/><text x="262" y="156" font-size="12" font-weight="600" fill="#0f1729" text-anchor="middle">medium</text><text x="262" y="256" font-size="13" fill="#0f1729" text-anchor="middle" >Trusting</text><rect x="390" y="30" width="340" height="246" rx="6" fill="none" stroke="#a6afc0" stroke-width="1" stroke-dasharray="4 3"/><text x="406" y="54" font-size="11" fill="#5a6478">With AI</text><line x1="430" y1="78" x2="430" y2="236" stroke="#a6afc0" stroke-width="1"/><line x1="430" y1="236" x2="700" y2="236" stroke="#a6afc0" stroke-width="1"/><text x="424" y="74" font-size="10.5" fill="#5a6478">Cost</text><rect x="480" y="230" width="64" height="6" fill="#b3c0d8" stroke="none"/><text x="512" y="222" font-size="12" font-weight="600" fill="#0f1729" text-anchor="middle">~0</text><text x="512" y="256" font-size="13" fill="#0f1729" text-anchor="middle" >Making</text><rect x="590" y="164" width="64" height="72" fill="#eef1f7" stroke="#1c2b4a" stroke-width="1.25"/><text x="622" y="156" font-size="12" font-weight="600" fill="#1c2b4a" text-anchor="middle">medium</text><text x="622" y="256" font-size="13" fill="#1c2b4a" text-anchor="middle" font-weight='600'>Trusting</text><line x1="294" y1="164" x2="590" y2="164" stroke="#a6afc0" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="0" y1="320" x2="760" y2="320" stroke="#e3e7ee" stroke-width="1"/>
+<text x="0" y="340" font-family="'DM Mono', ui-monospace, Consolas, monospace" font-size="10.5" letter-spacing="0.08em" fill="#78829a">FIG 1</text>
+<text x="60" y="341" font-size="12.5" fill="#5a6478">The cost of making falls to almost nothing. The cost of trusting stays.</text>
+</svg>
+</figure>
+
 ## Why we trust Excel
 
 We don't trust Excel because it is always right; spreadsheets are full of errors. We trust it because of four properties:
@@ -34,6 +45,21 @@ When output was limited by human bandwidth, the reviewer was almost never the bo
 - **Verification scales with AI:** does the number tie to the source, was the template followed, what changed since the last version.
 - **Judgment does not:** is this the right call. The way to scale judgment is to shrink how much of it each piece of work needs.
 
+<figure style="margin:2rem 0;overflow-x:auto">
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" style="height:auto;display:block;min-width:600px" viewBox="0 0 760 337" font-family="'DM Sans', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img">
+<title>Reviewer effort against output volume: verification by hand rises steeply, verification with AI stays flat, judgment rises steadily</title>
+<rect x="0.5" y="0.5" width="759" height="290" rx="4" fill="#f7f8fa" stroke="#e3e7ee" stroke-width="1"/>
+<line x1="80" y1="50" x2="80" y2="250" stroke="#a6afc0" stroke-width="1"/><line x1="80" y1="250" x2="560" y2="250" stroke="#a6afc0" stroke-width="1"/><text x="80" y="38" font-size="10.5" fill="#5a6478">Reviewer effort</text><text x="560" y="270" font-size="10.5" fill="#5a6478" text-anchor="end">Output volume</text>
+<path d="M80 250 C 200 200, 400 130, 560 62" fill="none" stroke="#a6afc0" stroke-width="1.25"/><text x="572" y="66" font-size="13" fill="#0f1729">Verification by hand</text>
+<path d="M80 250 L560 236" fill="none" stroke="#a6afc0" stroke-width="1.25" stroke-dasharray="4 3"/><text x="572" y="240" font-size="13" fill="#0f1729">Verification with AI</text>
+<path d="M80 250 L560 140" fill="none" stroke="#1c2b4a" stroke-width="1.5"/><text x="572" y="144" font-size="13" font-weight="600" fill="#1c2b4a">Judgment</text>
+<text x="400" y="198" font-size="10.5" fill="#5a6478">what’s left for the reviewer:</text><text x="400" y="211" font-size="10.5" fill="#5a6478">shrink it with a clean hand-off</text><text x="400" y="224" font-size="10.5" fill="#5a6478">and review by stakes</text>
+<line x1="0" y1="305" x2="760" y2="305" stroke="#e3e7ee" stroke-width="1"/>
+<text x="0" y="325" font-family="'DM Mono', ui-monospace, Consolas, monospace" font-size="10.5" letter-spacing="0.08em" fill="#78829a">FIG 2</text>
+<text x="60" y="326" font-size="12.5" fill="#5a6478">AI can carry verification as output grows; judgment still grows with it.</text>
+</svg>
+</figure>
+
 The line between generator and reviewer: the generator is the first reviewer. Before handing work over, they make sure the mechanics are done and the work is easy to review:
 
 - the source behind every claim;
@@ -58,7 +84,6 @@ Approval follows the stakes:
 - **High stakes** get a detailed review.
 
 The tiers move as trust builds. A task with a clean track record moves down a tier, which is how AI output earns the track record Excel already has.
-
 ## The pace gap is a trust gap
 
 There will always be fast and slow adopters of new technology, and they have to work together. E.g. when one person already writes in Claude Docs and the rest of the team still uses Microsoft Word, one side has to accommodate the other. Fast adopters trust the output because they have seen how it is made; slow adopters haven't.
@@ -81,6 +106,26 @@ Every role has a part in building trust. Roles have two independent axes: the **
 **Infra builders.** Build the supporting infra that makes the work pattern possible, and with it the properties that make output trustworthy: linked sources, version history, trusted data, a record of errors. E.g. when the team moves to Claude Artifacts, where is the record of how each artifact was generated kept, if not every user can adopt Claude Code? They have to stay on the edge of what tools are available, know how to build and maintain them securely and reliably, and move fast to keep up with the business side's intent. They also build the bridges between fast and slow adopters, such as conversion and shared storage.
 
 Infra builders are usually the binding constraint. A guru can show what's possible, but only infra makes it trustworthy at scale.
+
+<figure style="margin:2rem 0;overflow-x:auto">
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" style="height:auto;display:block;min-width:600px" viewBox="0 0 760 359" font-family="'DM Sans', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img">
+<title>How the functions interact: every scalable path from idea to adoption runs through infra builders</title>
+<rect x="0.5" y="0.5" width="759" height="312" rx="4" fill="#f7f8fa" stroke="#e3e7ee" stroke-width="1"/>
+<rect x="30" y="30" width="700" height="266" rx="6" fill="none" stroke="#a6afc0" stroke-width="1" stroke-dasharray="4 3"/><text x="46" y="54" font-size="11" fill="#5a6478">Key decision makers: set direction, thresholds and rewards</text>
+<rect x="50" y="126" width="140" height="66" rx="5" fill="#fff" stroke="#a6afc0" stroke-width="1.25"/><text x="120" y="152" font-size="13.5" font-weight="600" fill="#0f1729" text-anchor="middle">Gurus</text><text x="120" y="170" font-size="10.5" fill="#5a6478" text-anchor="middle">show what’s possible</text>
+<rect x="310" y="126" width="140" height="66" rx="5" fill="#eef1f7" stroke="#1c2b4a" stroke-width="1.25"/><text x="380" y="152" font-size="13.5" font-weight="600" fill="#1c2b4a" text-anchor="middle">Infra builders</text><text x="380" y="170" font-size="10.5" fill="#5a6478" text-anchor="middle">make it trustworthy</text>
+<rect x="570" y="126" width="140" height="66" rx="5" fill="#fff" stroke="#a6afc0" stroke-width="1.25"/><text x="640" y="152" font-size="13.5" font-weight="600" fill="#0f1729" text-anchor="middle">Project owners</text><text x="640" y="170" font-size="10.5" fill="#5a6478" text-anchor="middle">deliver</text>
+<rect x="570" y="228" width="140" height="56" rx="5" fill="#fff" stroke="#a6afc0" stroke-width="1.25"/><text x="640" y="252" font-size="13.5" font-weight="600" fill="#0f1729" text-anchor="middle">Followers</text><text x="640" y="269" font-size="10.5" fill="#5a6478" text-anchor="middle">adopt</text>
+<line x1="190" y1="159" x2="310" y2="159" stroke="#5a6478" stroke-width="1.1"/><path d="M304 155 L310 159 L304 163" fill="none" stroke="#5a6478" stroke-width="1.1"/><text x="250" y="151" font-size="10.5" fill="#5a6478" text-anchor="middle">intent</text>
+<line x1="450" y1="148" x2="570" y2="148" stroke="#5a6478" stroke-width="1.1"/><path d="M564 144 L570 148 L564 152" fill="none" stroke="#5a6478" stroke-width="1.1"/><text x="510" y="128" font-size="10.5" fill="#5a6478" text-anchor="middle">trusted tools</text><text x="510" y="140" font-size="10.5" fill="#5a6478" text-anchor="middle">and data</text>
+<line x1="570" y1="172" x2="450" y2="172" stroke="#5a6478" stroke-width="1.1"/><path d="M456 168 L450 172 L456 176" fill="none" stroke="#5a6478" stroke-width="1.1"/><text x="510" y="186" font-size="10.5" fill="#5a6478" text-anchor="middle">needs</text>
+<path d="M120 126 C 120 66, 640 66, 640 125" fill="none" stroke="#a6afc0" stroke-width="1.1" stroke-dasharray="4 3"/><path d="M634 118 L640 126 L646 118" fill="none" stroke="#a6afc0" stroke-width="1.1"/><text x="380" y="72" font-size="10.5" fill="#5a6478" text-anchor="middle">demos (don’t scale)</text>
+<line x1="640" y1="192" x2="640" y2="228" stroke="#5a6478" stroke-width="1.1"/><path d="M636 222 L640 228 L644 222" fill="none" stroke="#5a6478" stroke-width="1.1"/><text x="632" y="214" font-size="10.5" fill="#5a6478" text-anchor="end">ways of working</text>
+<line x1="0" y1="327" x2="760" y2="327" stroke="#e3e7ee" stroke-width="1"/>
+<text x="0" y="347" font-family="'DM Mono', ui-monospace, Consolas, monospace" font-size="10.5" letter-spacing="0.08em" fill="#78829a">FIG 3</text>
+<text x="60" y="348" font-size="12.5" fill="#5a6478">Every path from idea to adoption that scales runs through infra builders.</text>
+</svg>
+</figure>
 
 The common failure is infra held by people who understand neither agents nor the business intent. In a traditional organization infra is built as a control function: it owns the downside of every incident and none of the upside of adoption, so its rational answer is no. The guru, without admin rights, can't see what the options are and has to guess. A request stated as intent goes nowhere, so the guru ends up writing a detailed spec, and infra's job shrinks to blocking it. Agents run on intent; traditional IT runs on tickets.
 
@@ -120,6 +165,19 @@ Things change at different speeds, so each layer gets its own pace:
 - **Tools change constantly.** Infra builders absorb that behind a stable interface; followers shouldn't notice a model or tool swap.
 - **Workflows change on a fixed rhythm**, e.g. once a quarter, decided by the key decision makers. Project owners pilot a change first, and followers move only after the pilot proves it.
 - **Principles, and where the record lives, change rarely**, e.g. once a year.
+
+<figure style="margin:2rem 0;overflow-x:auto">
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" style="height:auto;display:block;min-width:600px" viewBox="0 0 760 322" font-family="'DM Sans', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img">
+<title>Tools change constantly, workflows quarterly, principles about yearly</title>
+<rect x="0.5" y="0.5" width="759" height="275" rx="4" fill="#f7f8fa" stroke="#e3e7ee" stroke-width="1"/>
+<text x="30" y="60" font-size="13.5" font-weight="600" fill="#0f1729">Tools</text><text x="30" y="76" font-size="10.5" fill="#5a6478">change constantly</text><line x1="260" y1="66" x2="730" y2="66" stroke="#a6afc0" stroke-width="1"/><text x="30" y="130" font-size="13.5" font-weight="600" fill="#0f1729">Workflows</text><text x="30" y="146" font-size="10.5" fill="#5a6478">change quarterly</text><line x1="260" y1="136" x2="730" y2="136" stroke="#a6afc0" stroke-width="1"/><text x="30" y="200" font-size="13.5" font-weight="600" fill="#1c2b4a">Principles</text><text x="30" y="216" font-size="10.5" fill="#5a6478">change rarely</text><line x1="260" y1="206" x2="730" y2="206" stroke="#a6afc0" stroke-width="1"/>
+<path d="M264 66V48M270 66V44M275 66V56M286 66V56M293 66V40M298 66V40M304 66V56M309 66V44M318 66V56M324 66V56M335 66V44M340 66V40M345 66V52M356 66V56M367 66V40M376 66V56M382 66V56M393 66V52M400 66V44M406 66V40M411 66V40M418 66V40M424 66V56M435 66V40M441 66V48M446 66V40M451 66V40M456 66V40M462 66V44M473 66V44M480 66V44M491 66V44M498 66V48M504 66V52M510 66V56M521 66V48M532 66V44M539 66V36M548 66V48M559 66V56M564 66V40M573 66V52M580 66V52M589 66V44M594 66V36M599 66V40M610 66V48M617 66V36M624 66V40M633 66V40M642 66V56M647 66V48M656 66V36M661 66V56M668 66V36M679 66V36M688 66V48M697 66V36M704 66V56M713 66V48M719 66V40M724 66V44" fill="none" stroke="#5a6478" stroke-width="1"/>
+<path d="M261 136V110M378.5 136V110M496 136V110M613.5 136V110" fill="none" stroke="#5a6478" stroke-width="1.25"/><line x1="495" y1="206" x2="495" y2="168" stroke="#1c2b4a" stroke-width="2.5"/><path d="M260 239 V244 H730 V239" fill="none" stroke="#a6afc0" stroke-width="1"/><text x="495" y="260" font-size="10.5" fill="#5a6478" text-anchor="middle">1 year</text>
+<line x1="0" y1="290" x2="760" y2="290" stroke="#e3e7ee" stroke-width="1"/>
+<text x="0" y="310" font-family="'DM Mono', ui-monospace, Consolas, monospace" font-size="10.5" letter-spacing="0.08em" fill="#78829a">FIG 4</text>
+<text x="60" y="311" font-size="12.5" fill="#5a6478">Tools churn constantly, workflows change by the quarter, principles about once a year.</text>
+</svg>
+</figure>
 
 Break the rhythm only when a new tool removes a bottleneck by a wide margin, not for small gains. Infra builders take the churn, project owners take the risk, and followers get stability.
 
