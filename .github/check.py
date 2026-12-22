@@ -1,4 +1,3 @@
-"""Checks the post sources and the built site: python .github/check.py (after a build into _site)."""
 import re
 import sys
 from pathlib import Path
@@ -6,17 +5,16 @@ from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "_site"
-# Any other key is vault-only frontmatter to strip.
 KEYS = {
     "layout", "title", "date", "lang", "permalink",
-    "wip",        # English: listed under Work in progress. Chinese: unlisted until removed.
-    "index",      # false: on no listing
-    "hide_toc",   # no table of contents
-    "hide_date",  # no date above the title
-    "source",     # the vault note the post is generated from (the blog-post skill's publish.py)
+    "wip",
+    "index",
+    "hide_toc",
+    "hide_date",
+    "source",
 }
 errors = []
-sys.stdout.reconfigure(encoding="utf-8")  # Windows pipes default to cp1252
+sys.stdout.reconfigure(encoding="utf-8")
 
 
 def frontmatter(text):
@@ -43,23 +41,19 @@ for path in [*ROOT.glob("*.md"), *ROOT.glob("zh/*.md")]:
         errors.append(f"{name}: wiki syntax; write [text]({{{{ 'slug' | relative_url }}}}) or ![alt](image/file.png)")
     if "```dataview" in prose:
         errors.append(f"{name}: dataview block does not render here")
-    # After a list or quote, kramdown nests such a heading inside it.
     for heading in re.findall(r"^(?:[ \t]*(?:>|[-*+] |\d+\. )|[ \t]+(?=\S)).*\n(#{1,6} .*)", prose, re.M):
         errors.append(f"{name}: needs a blank line before '{heading.strip()}'")
 
 for name, meta in posts.items():
     if not name.startswith("zh/"):
         continue
-    # Published Chinese URLs are /zh/<filename>, extensionless; breaking that breaks inbound links.
     if meta.get("lang") != "zh" or meta.get("permalink") != "/" + name[:-3]:
         errors.append(f"{name}: needs lang: zh and permalink: /{name[:-3]}")
     english = posts.get(name[3:])
     if english and english.get("date") != meta.get("date"):
         errors.append(f"{name}: date differs from {name[3:]}")
 
-# By stem: Pages renders a Markdown file without frontmatter to .html.
 for stem in ("CLAUDE", "AGENTS", "README", "Gemfile"):
-    # startswith, not glob: Windows globs ignore case and would catch claude-code-*.
     for found in (p for p in SITE.iterdir() if p.name.startswith(stem)):
         errors.append(f"_site/{found.name} is published")
 
@@ -72,7 +66,6 @@ for page in SITE.rglob("*.html"):
 
 
 def listing(page, zh, wip):
-    """The post links in the page's WIP or published section, against what frontmatter says."""
     html = (SITE / page).read_text(encoding="utf-8")
     sections = re.findall(r'<section class="article-section">.*?</section>', html, re.S)
     section = "".join(s for s in sections if ("pulse-dot" in s) == wip)

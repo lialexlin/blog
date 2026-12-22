@@ -22,7 +22,6 @@ layout: default
 
 <script>
   document.addEventListener('DOMContentLoaded', function() {
-    // Reading progress bar
     const progressBar = document.getElementById('reading-progress');
 
     function updateProgress() {
@@ -32,7 +31,6 @@ layout: default
       progressBar.style.width = progress + '%';
     }
 
-    // Back to top button visibility
     const backToTop = document.querySelector('.back-to-top');
     if (backToTop) {
       window.addEventListener('scroll', function() {
@@ -44,7 +42,6 @@ layout: default
       });
     }
 
-    // TOC functionality
     const content = document.querySelector('.article-content');
     const tocNav = document.getElementById('toc');
     const toc = document.querySelector('#toc ul');
@@ -77,7 +74,6 @@ layout: default
       toc.appendChild(li);
     });
 
-    // Detect manual TOC interaction (mouse/touch only, not programmatic scroll)
     if (tocNav) {
       tocNav.addEventListener('mouseenter', function() {
         tocUserInteracting = true;
@@ -121,20 +117,16 @@ layout: default
         if (isActive) activeLink = a;
       });
 
-      // Auto-scroll TOC to keep active item visible (unless user is interacting with TOC)
       if (activeLink && tocNav && !tocUserInteracting) {
         const li = activeLink.parentElement;
         const liRect = li.getBoundingClientRect();
         const tocRect = tocNav.getBoundingClientRect();
 
-        // Check if link is outside visible area of TOC
         const buffer = 30;
         if (liRect.top < tocRect.top + buffer) {
-          // Link is above visible area
           const scrollAmount = tocRect.top - liRect.top + buffer;
           tocNav.scrollTo({ top: tocNav.scrollTop - scrollAmount, behavior: 'smooth' });
         } else if (liRect.bottom > tocRect.bottom - buffer) {
-          // Link is below visible area
           const scrollAmount = liRect.bottom - tocRect.bottom + buffer;
           tocNav.scrollTo({ top: tocNav.scrollTop + scrollAmount, behavior: 'smooth' });
         }
@@ -149,7 +141,6 @@ layout: default
     updateProgress();
     updateActiveHeading();
 
-    // Highlight heading when TOC link is clicked
     document.querySelectorAll('#toc a').forEach(link => {
       link.addEventListener('click', function(e) {
         const targetId = this.getAttribute('href').slice(1);
@@ -166,7 +157,6 @@ layout: default
 </script>
 
 <script>
-  // Figures: a tap or Enter opens an inline-SVG figure full-screen, where it can be panned and pinch-zoomed.
   document.addEventListener('DOMContentLoaded', function() {
     function close(overlay) {
       overlay.remove();

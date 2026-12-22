@@ -1,6 +1,3 @@
-# Builds the site with GitHub Pages' own engine on every PR, so a change that
-# breaks the live build fails here instead of on main. Build only, no deploy.
-# Retire when Pages switches to an Actions deploy that builds the PR the same way.
 name: Pages build
 on:
   pull_request:
